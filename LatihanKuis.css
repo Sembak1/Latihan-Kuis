@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: 
+    radial-gradient(circle 600px at bottom right,
+      rgba(95, 48, 248, 0.6) 0%,
+      rgba(252, 136, 103, 0.5) 60%,
+      transparent 100%),
+    #1A1A1A;
+  background-blend-mode: screen;
+  color: #fff;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  padding: 50px 10%;
+  background: transparent;
+}
+
+.kiri-header {
+  display: flex;
+  flex-direction: column;
+}
+
+.kanan-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.judul-header {
+  font-size: 64px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #5F30F8, #FC8867);
+  background-clip: text;            
+  -webkit-background-clip: text;      
+  -webkit-text-fill-color: transparent;
+}
+
+.deskripsi-header {
+  margin-top: 10px;
+  font-size: 20px;
+  color: #ccc;
+}
+
+.tombol-slider {
+  border: none;
+  background: #2D272A;
+  color: #ffffff;
+  width: 70px;
+  height: 70px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;       
+  justify-content: center;   
+  margin-right: 10px;
+  z-index: 2;
+}
+
+.tombol-slider:hover {
+  background: rgba(43,39,41, 0.7);
+  transform: scale(1.1);
+}
+
+.tombol-slider .material-symbols-outlined {
+  font-size: 30px;
+}
+
+.bagian-testimonial {
+  position: relative;
+  padding: 50px 20px 100px 20px;
+}
+
+.kontainer-testimonial {
+  overflow: hidden;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  padding-left: 20px;
+}
+
+.slider-testimonial {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.5s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.kartu {
+  background: rgba(33,33,33,0.6);
+  border-radius: 12px;
+  padding: 55px;
+  min-width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  position: relative;
+  top: -40px;
+  z-index: 2;
+}
+
+.kartu img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin: 10px 0;
+}
+
+.kartu h3 {
+  margin: 5px 0;
+}
+
+.kartu span {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.rating .material-symbols-outlined {
+  font-size: 28px;
+  color: gold;
+  vertical-align: middle;
+}
